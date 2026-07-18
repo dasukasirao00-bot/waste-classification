@@ -1,0 +1,118 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f7f6;
+  color: #1f2937;
+}
+
+.container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 24px;
+  text-align: center;
+}
+
+.upload-section {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.preview img {
+  max-width: 100%;
+  max-height: 320px;
+  margin-top: 16px;
+  border-radius: 10px;
+}
+
+.actions {
+  margin-top: 16px;
+}
+
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+  transition: transform 120ms ease, box-shadow 120ms ease, opacity 120ms ease;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.reset-btn {
+  background: #6b7280;
+}
+
+/* New gradient button styles */
+.btn {
+  padding: 12px 22px;
+  font-weight: 600;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(16, 24, 40, 0.08);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn.primary {
+  background: linear-gradient(135deg, #06b6d4 0%, #3b82f6 50%, #8b5cf6 100%);
+  box-shadow: 0 8px 30px rgba(59,130,246,0.18);
+}
+
+.btn.secondary {
+  background: linear-gradient(135deg, #6b7280 0%, #374151 100%);
+  box-shadow: 0 8px 24px rgba(55,65,81,0.12);
+}
+
+.btn.disabled,
+.btn[disabled],
+button:disabled {
+  opacity: 0.6;
+  transform: none;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.btn:hover:not(.disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 40px rgba(59,130,246,0.16);
+}
+
+.actions { display:flex; gap:12px; justify-content:center; align-items:center; margin-top:18px }
+
+/* Tighter preview card */
+.upload-section { max-width:520px; margin: 0 auto }
+
+/* Make result card visually aligned with screenshot */
+.result { padding: 22px }
+
+.confidence-bar { height: 12px; border-radius: 8px; }
+
+.result {
+  margin-top: 20px;
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: left;
+}
+
+.error-message {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.confidence-bar {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.probabilities ul {
+  padding-left: 18px;
+}
